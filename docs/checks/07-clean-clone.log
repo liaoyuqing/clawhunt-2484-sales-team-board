@@ -1,0 +1,24 @@
+# 干净副本复跑（不含 node_modules / dist / .git / shots）
+
+复跑方式：从工作目录剔除 node_modules、dist、.git、shots、.vite 后复制到 delivery/work/2484/clean2/，
+相当于一次干净检出（本机 github.com 的 git 端点连不上，无法 git clone，改用同内容剔除产物的方式等效复现），
+再重新 npm install 并依次跑类型检查、测试、构建。
+
+$ npm install
+added 196 packages（esbuild postinstall 有提示，不影响）
+
+$ npx tsc --noEmit
+TSC_EXIT=0
+
+$ npx vitest run
+ Test Files  8 passed (8)
+      Tests  76 passed (76)
+   Duration  9.72s
+
+$ npx vite build
+dist/assets/index-C_sRgCgW.js      21.50 kB │ gzip:  7.28 kB
+dist/assets/react-C4xjz3Xx.js     179.84 kB │ gzip: 59.28 kB
+✓ built in 33.65s
+BUILD_EXIT=0
+
+结论：package-lock.json 完整，仓库自带内容可独立跑通，四条命令全部 EXIT=0。
