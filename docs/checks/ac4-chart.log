@@ -1,0 +1,20 @@
+# AC4 堆叠条形图每名顾问一行且分段数等于阶段数（实测，DOM 段元素逐个计数）
+entry=?role=site_owner
+route=/sales/team?role=site_owner
+advisors=8
+rows=8
+stages=5
+segs_per_row=[5,5,5,5,5,5,5,5]
+height_sums=[120,120,120,120,120,120,120,120]
+row_totals=[42,47,18,33,39,44,25,21]
+row advisor=A-01 name=张伟 segs=5 stages=new>contacted>visited>negotiating>signed counts=[12,10,8,7,5] sum=42 total=42 height_sum=120 colors=[rgb(0, 82, 217),rgb(43, 164, 113),rgb(227, 115, 24),rgb(139, 92, 246),rgb(213, 73, 65)]
+row advisor=A-02 name=李娜 segs=5 stages=new>contacted>visited>negotiating>signed counts=[14,12,9,7,5] sum=47 total=47 height_sum=120 colors=[rgb(0, 82, 217),rgb(43, 164, 113),rgb(227, 115, 24),rgb(139, 92, 246),rgb(213, 73, 65)]
+row advisor=A-03 name=王强 segs=5 stages=new>contacted>visited>negotiating>signed counts=[6,4,3,3,2] sum=18 total=18 height_sum=120 colors=[rgb(0, 82, 217),rgb(43, 164, 113),rgb(227, 115, 24),rgb(139, 92, 246),rgb(213, 73, 65)]
+row advisor=A-04 name=陈静 segs=5 stages=new>contacted>visited>negotiating>signed counts=[9,8,7,5,4] sum=33 total=33 height_sum=120 colors=[rgb(0, 82, 217),rgb(43, 164, 113),rgb(227, 115, 24),rgb(139, 92, 246),rgb(213, 73, 65)]
+row advisor=A-05 name=刘洋 segs=5 stages=new>contacted>visited>negotiating>signed counts=[11,9,8,6,5] sum=39 total=39 height_sum=120 colors=[rgb(0, 82, 217),rgb(43, 164, 113),rgb(227, 115, 24),rgb(139, 92, 246),rgb(213, 73, 65)]
+row advisor=A-06 name=赵敏 segs=5 stages=new>contacted>visited>negotiating>signed counts=[13,11,8,7,5] sum=44 total=44 height_sum=120 colors=[rgb(0, 82, 217),rgb(43, 164, 113),rgb(227, 115, 24),rgb(139, 92, 246),rgb(213, 73, 65)]
+row advisor=A-07 name=孙磊 segs=5 stages=new>contacted>visited>negotiating>signed counts=[7,6,5,4,3] sum=25 total=25 height_sum=120 colors=[rgb(0, 82, 217),rgb(43, 164, 113),rgb(227, 115, 24),rgb(139, 92, 246),rgb(213, 73, 65)]
+row advisor=A-08 name=周婷 segs=5 stages=new>contacted>visited>negotiating>signed counts=[6,5,4,3,3] sum=21 total=21 height_sum=120 colors=[rgb(0, 82, 217),rgb(43, 164, 113),rgb(227, 115, 24),rgb(139, 92, 246),rgb(213, 73, 65)]
+distinct_colors_per_row=5,5,5,5,5,5,5,5
+screenshot=docs/screenshots/ac4-funnel-stack.png
+console_errors=0

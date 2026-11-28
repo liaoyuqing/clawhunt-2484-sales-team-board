@@ -1,0 +1,20 @@
+# AC2 阶段超时数 > 0 的单元格标红（实测，computed style 取自真浏览器）
+entry=?role=site_owner
+route=/sales/team?role=site_owner
+rule=.board-table td.overdue-cell { background:#fdecea; color:var(--board-danger) }  --board-danger=#d54941
+expect_text_color=rgb(213, 73, 65)
+name=张伟 id=A-01 overdue=3 color=rgb(213, 73, 65) marked=true class=overdue-cell
+name=李娜 id=A-02 overdue=5 color=rgb(213, 73, 65) marked=true class=overdue-cell
+name=王强 id=A-03 overdue=0 color=rgb(31, 39, 51) marked=false class=-
+name=陈静 id=A-04 overdue=1 color=rgb(213, 73, 65) marked=true class=overdue-cell
+name=刘洋 id=A-05 overdue=2 color=rgb(213, 73, 65) marked=true class=overdue-cell
+name=赵敏 id=A-06 overdue=4 color=rgb(213, 73, 65) marked=true class=overdue-cell
+name=孙磊 id=A-07 overdue=1 color=rgb(213, 73, 65) marked=true class=overdue-cell
+name=周婷 id=A-08 overdue=0 color=rgb(31, 39, 51) marked=false class=-
+marked_count=6
+clean_count=2
+marked_all_red=true
+clean_none_red=true
+screenshot=docs/screenshots/ac2-overdue-red.png
+screenshot_zoom=docs/screenshots/ac2-overdue-red-zoom.png
+console_errors=0

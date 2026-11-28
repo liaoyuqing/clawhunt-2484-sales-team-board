@@ -1,0 +1,13 @@
+# 看板整体（实测）
+route=/sales/team
+viewport=1440x1080
+device_scale_factor=2
+shots=8
+entry_queries={"consultant":"?role=consultant","supervisor":"?role=supervisor","siteOwner":"?role=site_owner"}
+team_scope_rows=4
+site_scope_rows=8
+team_scope=team
+site_scope=site
+scope_value_after_switch=team-sup-b
+screenshots=docs/screenshots/ac1-403.png , docs/screenshots/ac2-overdue-red.png , docs/screenshots/ac2-overdue-red-zoom.png , docs/screenshots/ac3-transfer-dialog.png , docs/screenshots/ac3-transfer-after.png , docs/screenshots/ac4-funnel-stack.png , docs/screenshots/board-full.png , docs/screenshots/board-scope-switch.png
+console_errors_total=0

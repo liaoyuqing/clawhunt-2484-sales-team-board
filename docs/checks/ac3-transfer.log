@@ -1,0 +1,19 @@
+# AC3 清单中转派成功后该行负责人更新（实测，真浏览器点选 + 真请求）
+entry=?role=site_owner
+route=/sales/team?role=site_owner
+lead_id=L-1042
+before=张伟
+after=王强
+request={"leadId":"L-1042","toAdvisorId":"A-03"}
+after_text=王强
+after_owner_id=A-03
+after_owner_name=王强
+dialog_closed=true
+overdue_row_count=7
+dialog_candidate_count=3
+dialog_candidates=A-02:李娜（主管 A 团队） | A-03:王强（主管 A 团队） | A-04:陈静（主管 A 团队）
+dialog_target_line=青桁智能装备 · 当前负责人 张伟
+in_place_update=true（只改这一行，清单未重载，行数仍为 7）
+rollback_case=component test: transfer fails -> owner reverts to old value + row error shown
+screenshots=docs/screenshots/ac3-transfer-dialog.png , docs/screenshots/ac3-transfer-after.png
+console_errors=0

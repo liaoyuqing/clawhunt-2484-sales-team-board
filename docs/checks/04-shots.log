@@ -1,0 +1,11 @@
+$ node scripts/screenshot.mjs
+
+SHOT ac1-403 has403=true title=无权访问 memberTable=false
+SHOT ac2-overdue-red marked=张伟:3|李娜:5|陈静:1|刘洋:2|赵敏:4|孙磊:1 allRed=true
+SHOT ac3 before=张伟 after=王强 options=3
+SHOT ac4-funnel-stack advisors=8 stageCount=5 segsPerRow=5,5,5,5,5,5,5,5
+SHOT board-full team_rows=4 site_rows=8 after_switch_to_team_b rows=4
+WROTE 8 PNG into docs/screenshots
+
+
+EXIT=0

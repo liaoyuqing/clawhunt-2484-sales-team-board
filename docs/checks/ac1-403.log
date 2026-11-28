@@ -1,0 +1,16 @@
+# AC1 顾问访问 /sales/team 显示 403 页（实测，来自真浏览器 DOM）
+entry=?role=consultant
+route=/sales/team?role=consultant
+role=consultant
+board_403=true
+board_403_title=无权访问
+board_403_desc=该页面仅招商主管与会所负责人可访问
+board_403_code=403
+member_table=null
+overdue_table=null
+funnel_chart=null
+scope_switch=null
+redirected=false
+screenshot=docs/screenshots/ac1-403.png
+screenshot_zoom=n/a
+console_errors=0

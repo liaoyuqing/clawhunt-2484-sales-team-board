@@ -1,0 +1,78 @@
+$ node scripts/verify-shots.mjs
+
+OK   ac1-403 是 PNG（魔数 89504e470d0a1a0a），字节数 61396
+OK   ac1-403 字节数 > 15000（实际 61396）
+OK   ac1-403 控制台错误数 = 0（实际 0）
+OK   ac2-overdue-red 是 PNG（魔数 89504e470d0a1a0a），字节数 298441
+OK   ac2-overdue-red 字节数 > 15000（实际 298441）
+OK   ac2-overdue-red 控制台错误数 = 0（实际 0）
+OK   ac2-overdue-red-zoom 是 PNG（魔数 89504e470d0a1a0a），字节数 131945
+OK   ac2-overdue-red-zoom 字节数 > 15000（实际 131945）
+OK   ac2-overdue-red-zoom 控制台错误数 = 0（实际 0）
+OK   ac3-transfer-dialog 是 PNG（魔数 89504e470d0a1a0a），字节数 229053
+OK   ac3-transfer-dialog 字节数 > 15000（实际 229053）
+OK   ac3-transfer-dialog 控制台错误数 = 0（实际 0）
+OK   ac3-transfer-after 是 PNG（魔数 89504e470d0a1a0a），字节数 192150
+OK   ac3-transfer-after 字节数 > 15000（实际 192150）
+OK   ac3-transfer-after 控制台错误数 = 0（实际 0）
+OK   ac4-funnel-stack 是 PNG（魔数 89504e470d0a1a0a），字节数 63073
+OK   ac4-funnel-stack 字节数 > 15000（实际 63073）
+OK   ac4-funnel-stack 控制台错误数 = 0（实际 0）
+OK   board-full 是 PNG（魔数 89504e470d0a1a0a），字节数 488025
+OK   board-full 字节数 > 15000（实际 488025）
+OK   board-full 控制台错误数 = 0（实际 0）
+OK   board-scope-switch 是 PNG（魔数 89504e470d0a1a0a），字节数 290206
+OK   board-scope-switch 字节数 > 15000（实际 290206）
+OK   board-scope-switch 控制台错误数 = 0（实际 0）
+OK   PNG 数量 = 8（实际 8）
+OK   视口 1440x1080
+OK   设备像素比 = 2
+OK   AC1：board-403 存在
+OK   AC1：标题是「无权访问」（实际 无权访问）
+OK   AC1：说明文案逐字一致（实际 该页面仅招商主管与会所负责人可访问）
+OK   AC1：页面显示状态码 403
+OK   AC1：403 页没有成员表
+OK   AC1：403 页没有超时清单
+OK   AC1：403 页没有漏斗图
+OK   AC1：403 页没有范围切换控件
+OK   AC1：入口参数是 ?role=consultant
+OK   AC1：是就地渲染而非重定向（地址仍是 /sales/team?role=consultant）
+OK   AC2：至少 3 名顾问超时数 > 0（实际 6：张伟=3 李娜=5 陈静=1 刘洋=2 赵敏=4 孙磊=1）
+OK   AC2：至少 1 名顾问超时数 = 0 作反向对照（王强,周婷）
+OK   AC2：所有超时单元格文字色为 rgb(213, 73, 65)（张伟=rgb(213, 73, 65) 李娜=rgb(213, 73, 65) 陈静=rgb(213, 73, 65) 刘洋=rgb(213, 73, 65) 赵敏=rgb(213, 73, 65) 孙磊=rgb(213, 73, 65)）
+OK   AC2：标记全体判红
+OK   AC2：超时数为 0 的单元格不带 overdue-cell 且不是红色
+OK   AC2：标红行数 6 与超时 > 0 的顾问数 6 一致
+OK   AC3：转派前负责人非空（张伟）
+OK   AC3：转派前负责人是张伟（实际 张伟）
+OK   AC3：转派弹窗已打开
+OK   AC3：下拉只列同团队另 3 名顾问（实际 3）
+OK   AC3：下拉候选 = A 团队除本人外三人（A-02,A-03,A-04）
+OK   AC3：转派后负责人 id 变成 A-03（实际 A-03）
+OK   AC3：转派后行内显示新顾问名「王强」（实际 王强）
+OK   AC3：行的 data-owner-name 同步为「王强」
+OK   AC3：转派成功后弹窗关闭
+OK   AC3：清单行数仍是 7（就地更新，未整体重载）
+OK   AC3：请求体 {leadId:L-1042,toAdvisorId:A-03} 与界面操作一致
+OK   AC4：阶段数 = 5（实际 5）
+OK   AC4：顾问数 = 8（实际 8）
+OK   AC4：漏斗行数 8 等于顾问数 8
+OK   AC4：每行分段数都是 5（5,5,5,5,5,5,5,5）
+OK   AC4：每行五段顺序都是 新线索→已联系→已到访→洽谈中→已签约
+OK   AC4：每行分段数值之和等于该行线索总数（42,47,18,33,39,44,25,21）
+OK   AC4：每行分段高度之和等于条高 120（120,120,120,120,120,120,120,120）
+OK   AC4：每行五段五色互不相同
+OK   范围切换：主管 A 团队 4 行（实际 4）
+OK   范围切换：全会所 8 行（实际 8）
+OK   范围切换：切换前 scope=team（实际 team）
+OK   范围切换：切到全会所后 scope=site（实际 site）
+OK   范围切换：再切到主管 B 团队后 4 行（实际 4）
+OK   范围切换：再切到主管 B 团队后选中项为 team-sup-b（实际 team-sup-b）
+OK   金额：A-01 的原始值 1234500 分（实际 1234500）
+OK   金额：1234500 分显示为 12,345（实际 12,345）
+OK   持有线索数显示为「42 / 50」（实际 42 / 50）
+SHOTS=8 FAILED=0
+VERIFY_SHOTS=PASS
+
+
+EXIT=0
