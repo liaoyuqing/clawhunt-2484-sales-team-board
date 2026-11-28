@@ -1,0 +1,2243 @@
+{
+  "panelRoute": "/sales/team",
+  "viewport": {
+    "width": 1440,
+    "height": 1080
+  },
+  "deviceScaleFactor": 2,
+  "entryQueries": {
+    "consultant": "?role=consultant",
+    "supervisor": "?role=supervisor",
+    "siteOwner": "?role=site_owner"
+  },
+  "shots": [
+    {
+      "name": "ac1-403",
+      "file": "docs/screenshots/ac1-403.png",
+      "route": "/sales/team?role=consultant",
+      "entry": "?role=consultant",
+      "state": {
+        "has403": true,
+        "title": "无权访问",
+        "desc": "该页面仅招商主管与会所负责人可访问",
+        "code": "403",
+        "memberTable": false,
+        "overdueTable": false,
+        "funnelChart": false,
+        "scopeSwitch": false
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "ac2-overdue-red",
+      "file": "docs/screenshots/ac2-overdue-red.png",
+      "route": "/sales/team?role=site_owner",
+      "entry": "?role=site_owner",
+      "state": {
+        "role": "site_owner",
+        "scope": "site",
+        "scopeValue": "site-all",
+        "memberRowCount": 8,
+        "members": [
+          {
+            "id": "A-01",
+            "name": "张伟",
+            "overdueCount": 3,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "12,345",
+            "amountCents": 1234500,
+            "holdingText": "42 / 50"
+          },
+          {
+            "id": "A-02",
+            "name": "李娜",
+            "overdueCount": 5,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "8,600",
+            "amountCents": 860000,
+            "holdingText": "47 / 50"
+          },
+          {
+            "id": "A-03",
+            "name": "王强",
+            "overdueCount": 0,
+            "overdueClass": false,
+            "overdueColor": "rgb(31, 39, 51)",
+            "amountText": "0",
+            "amountCents": 0,
+            "holdingText": "18 / 40"
+          },
+          {
+            "id": "A-04",
+            "name": "陈静",
+            "overdueCount": 1,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "24,100",
+            "amountCents": 2410000,
+            "holdingText": "33 / 45"
+          },
+          {
+            "id": "A-05",
+            "name": "刘洋",
+            "overdueCount": 2,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "17,500",
+            "amountCents": 1750000,
+            "holdingText": "39 / 50"
+          },
+          {
+            "id": "A-06",
+            "name": "赵敏",
+            "overdueCount": 4,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "5,200",
+            "amountCents": 520000,
+            "holdingText": "44 / 50"
+          },
+          {
+            "id": "A-07",
+            "name": "孙磊",
+            "overdueCount": 1,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "9,900",
+            "amountCents": 990000,
+            "holdingText": "25 / 40"
+          },
+          {
+            "id": "A-08",
+            "name": "周婷",
+            "overdueCount": 0,
+            "overdueClass": false,
+            "overdueColor": "rgb(31, 39, 51)",
+            "amountText": "3,800",
+            "amountCents": 380000,
+            "holdingText": "21 / 40"
+          }
+        ],
+        "funnel": {
+          "advisorCount": 8,
+          "stageCount": 5,
+          "rows": [
+            {
+              "advisorId": "A-01",
+              "advisorName": "张伟",
+              "segmentCount": 5,
+              "total": 42,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                12,
+                10,
+                8,
+                7,
+                5
+              ],
+              "heights": [
+                34.29,
+                28.57,
+                22.86,
+                20,
+                14.28
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-02",
+              "advisorName": "李娜",
+              "segmentCount": 5,
+              "total": 47,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                14,
+                12,
+                9,
+                7,
+                5
+              ],
+              "heights": [
+                35.74,
+                30.64,
+                22.98,
+                17.87,
+                12.77
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-03",
+              "advisorName": "王强",
+              "segmentCount": 5,
+              "total": 18,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                6,
+                4,
+                3,
+                3,
+                2
+              ],
+              "heights": [
+                40,
+                26.67,
+                20,
+                20,
+                13.33
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-04",
+              "advisorName": "陈静",
+              "segmentCount": 5,
+              "total": 33,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                9,
+                8,
+                7,
+                5,
+                4
+              ],
+              "heights": [
+                32.73,
+                29.09,
+                25.45,
+                18.18,
+                14.55
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-05",
+              "advisorName": "刘洋",
+              "segmentCount": 5,
+              "total": 39,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                11,
+                9,
+                8,
+                6,
+                5
+              ],
+              "heights": [
+                33.85,
+                27.69,
+                24.62,
+                18.46,
+                15.38
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-06",
+              "advisorName": "赵敏",
+              "segmentCount": 5,
+              "total": 44,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                13,
+                11,
+                8,
+                7,
+                5
+              ],
+              "heights": [
+                35.45,
+                30,
+                21.82,
+                19.09,
+                13.64
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-07",
+              "advisorName": "孙磊",
+              "segmentCount": 5,
+              "total": 25,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                7,
+                6,
+                5,
+                4,
+                3
+              ],
+              "heights": [
+                33.6,
+                28.8,
+                24,
+                19.2,
+                14.4
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-08",
+              "advisorName": "周婷",
+              "segmentCount": 5,
+              "total": 21,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                6,
+                5,
+                4,
+                3,
+                3
+              ],
+              "heights": [
+                34.29,
+                28.57,
+                22.86,
+                17.14,
+                17.14
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            }
+          ]
+        },
+        "overdueRowCount": 7,
+        "conversion": [
+          "78.6%",
+          "62.1%",
+          "44.3%",
+          "27.5%"
+        ]
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "ac2-overdue-red-zoom",
+      "file": "docs/screenshots/ac2-overdue-red-zoom.png",
+      "route": "/sales/team?role=site_owner",
+      "entry": "?role=site_owner",
+      "state": {
+        "role": "site_owner",
+        "scope": "site",
+        "scopeValue": "site-all",
+        "memberRowCount": 8,
+        "members": [
+          {
+            "id": "A-01",
+            "name": "张伟",
+            "overdueCount": 3,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "12,345",
+            "amountCents": 1234500,
+            "holdingText": "42 / 50"
+          },
+          {
+            "id": "A-02",
+            "name": "李娜",
+            "overdueCount": 5,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "8,600",
+            "amountCents": 860000,
+            "holdingText": "47 / 50"
+          },
+          {
+            "id": "A-03",
+            "name": "王强",
+            "overdueCount": 0,
+            "overdueClass": false,
+            "overdueColor": "rgb(31, 39, 51)",
+            "amountText": "0",
+            "amountCents": 0,
+            "holdingText": "18 / 40"
+          },
+          {
+            "id": "A-04",
+            "name": "陈静",
+            "overdueCount": 1,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "24,100",
+            "amountCents": 2410000,
+            "holdingText": "33 / 45"
+          },
+          {
+            "id": "A-05",
+            "name": "刘洋",
+            "overdueCount": 2,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "17,500",
+            "amountCents": 1750000,
+            "holdingText": "39 / 50"
+          },
+          {
+            "id": "A-06",
+            "name": "赵敏",
+            "overdueCount": 4,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "5,200",
+            "amountCents": 520000,
+            "holdingText": "44 / 50"
+          },
+          {
+            "id": "A-07",
+            "name": "孙磊",
+            "overdueCount": 1,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "9,900",
+            "amountCents": 990000,
+            "holdingText": "25 / 40"
+          },
+          {
+            "id": "A-08",
+            "name": "周婷",
+            "overdueCount": 0,
+            "overdueClass": false,
+            "overdueColor": "rgb(31, 39, 51)",
+            "amountText": "3,800",
+            "amountCents": 380000,
+            "holdingText": "21 / 40"
+          }
+        ],
+        "funnel": {
+          "advisorCount": 8,
+          "stageCount": 5,
+          "rows": [
+            {
+              "advisorId": "A-01",
+              "advisorName": "张伟",
+              "segmentCount": 5,
+              "total": 42,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                12,
+                10,
+                8,
+                7,
+                5
+              ],
+              "heights": [
+                34.29,
+                28.57,
+                22.86,
+                20,
+                14.28
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-02",
+              "advisorName": "李娜",
+              "segmentCount": 5,
+              "total": 47,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                14,
+                12,
+                9,
+                7,
+                5
+              ],
+              "heights": [
+                35.74,
+                30.64,
+                22.98,
+                17.87,
+                12.77
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-03",
+              "advisorName": "王强",
+              "segmentCount": 5,
+              "total": 18,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                6,
+                4,
+                3,
+                3,
+                2
+              ],
+              "heights": [
+                40,
+                26.67,
+                20,
+                20,
+                13.33
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-04",
+              "advisorName": "陈静",
+              "segmentCount": 5,
+              "total": 33,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                9,
+                8,
+                7,
+                5,
+                4
+              ],
+              "heights": [
+                32.73,
+                29.09,
+                25.45,
+                18.18,
+                14.55
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-05",
+              "advisorName": "刘洋",
+              "segmentCount": 5,
+              "total": 39,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                11,
+                9,
+                8,
+                6,
+                5
+              ],
+              "heights": [
+                33.85,
+                27.69,
+                24.62,
+                18.46,
+                15.38
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-06",
+              "advisorName": "赵敏",
+              "segmentCount": 5,
+              "total": 44,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                13,
+                11,
+                8,
+                7,
+                5
+              ],
+              "heights": [
+                35.45,
+                30,
+                21.82,
+                19.09,
+                13.64
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-07",
+              "advisorName": "孙磊",
+              "segmentCount": 5,
+              "total": 25,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                7,
+                6,
+                5,
+                4,
+                3
+              ],
+              "heights": [
+                33.6,
+                28.8,
+                24,
+                19.2,
+                14.4
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-08",
+              "advisorName": "周婷",
+              "segmentCount": 5,
+              "total": 21,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                6,
+                5,
+                4,
+                3,
+                3
+              ],
+              "heights": [
+                34.29,
+                28.57,
+                22.86,
+                17.14,
+                17.14
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            }
+          ]
+        },
+        "overdueRowCount": 7,
+        "conversion": [
+          "78.6%",
+          "62.1%",
+          "44.3%",
+          "27.5%"
+        ]
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "ac3-transfer-dialog",
+      "file": "docs/screenshots/ac3-transfer-dialog.png",
+      "route": "/sales/team?role=site_owner",
+      "entry": "?role=site_owner",
+      "state": {
+        "dialog": true,
+        "targetLine": "青桁智能装备 · 当前负责人 张伟",
+        "options": [
+          {
+            "value": "A-02",
+            "label": "李娜（主管 A 团队）"
+          },
+          {
+            "value": "A-03",
+            "label": "王强（主管 A 团队）"
+          },
+          {
+            "value": "A-04",
+            "label": "陈静（主管 A 团队）"
+          }
+        ],
+        "optionCount": 3,
+        "currentAdvisor": "A-01",
+        "leadId": "L-1042"
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "ac3-transfer-after",
+      "file": "docs/screenshots/ac3-transfer-after.png",
+      "route": "/sales/team?role=site_owner",
+      "entry": "?role=site_owner",
+      "state": {
+        "ownerText": "王强",
+        "ownerId": "A-03",
+        "ownerName": "王强",
+        "dialogClosed": true,
+        "rowCount": 7
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "ac4-funnel-stack",
+      "file": "docs/screenshots/ac4-funnel-stack.png",
+      "route": "/sales/team?role=site_owner",
+      "entry": "?role=site_owner",
+      "state": {
+        "role": "site_owner",
+        "scope": "site",
+        "scopeValue": "site-all",
+        "memberRowCount": 8,
+        "members": [
+          {
+            "id": "A-01",
+            "name": "张伟",
+            "overdueCount": 3,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "12,345",
+            "amountCents": 1234500,
+            "holdingText": "42 / 50"
+          },
+          {
+            "id": "A-02",
+            "name": "李娜",
+            "overdueCount": 5,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "8,600",
+            "amountCents": 860000,
+            "holdingText": "47 / 50"
+          },
+          {
+            "id": "A-03",
+            "name": "王强",
+            "overdueCount": 0,
+            "overdueClass": false,
+            "overdueColor": "rgb(31, 39, 51)",
+            "amountText": "0",
+            "amountCents": 0,
+            "holdingText": "18 / 40"
+          },
+          {
+            "id": "A-04",
+            "name": "陈静",
+            "overdueCount": 1,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "24,100",
+            "amountCents": 2410000,
+            "holdingText": "33 / 45"
+          },
+          {
+            "id": "A-05",
+            "name": "刘洋",
+            "overdueCount": 2,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "17,500",
+            "amountCents": 1750000,
+            "holdingText": "39 / 50"
+          },
+          {
+            "id": "A-06",
+            "name": "赵敏",
+            "overdueCount": 4,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "5,200",
+            "amountCents": 520000,
+            "holdingText": "44 / 50"
+          },
+          {
+            "id": "A-07",
+            "name": "孙磊",
+            "overdueCount": 1,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "9,900",
+            "amountCents": 990000,
+            "holdingText": "25 / 40"
+          },
+          {
+            "id": "A-08",
+            "name": "周婷",
+            "overdueCount": 0,
+            "overdueClass": false,
+            "overdueColor": "rgb(31, 39, 51)",
+            "amountText": "3,800",
+            "amountCents": 380000,
+            "holdingText": "21 / 40"
+          }
+        ],
+        "funnel": {
+          "advisorCount": 8,
+          "stageCount": 5,
+          "rows": [
+            {
+              "advisorId": "A-01",
+              "advisorName": "张伟",
+              "segmentCount": 5,
+              "total": 42,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                12,
+                10,
+                8,
+                7,
+                5
+              ],
+              "heights": [
+                34.29,
+                28.57,
+                22.86,
+                20,
+                14.28
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-02",
+              "advisorName": "李娜",
+              "segmentCount": 5,
+              "total": 47,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                14,
+                12,
+                9,
+                7,
+                5
+              ],
+              "heights": [
+                35.74,
+                30.64,
+                22.98,
+                17.87,
+                12.77
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-03",
+              "advisorName": "王强",
+              "segmentCount": 5,
+              "total": 18,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                6,
+                4,
+                3,
+                3,
+                2
+              ],
+              "heights": [
+                40,
+                26.67,
+                20,
+                20,
+                13.33
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-04",
+              "advisorName": "陈静",
+              "segmentCount": 5,
+              "total": 33,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                9,
+                8,
+                7,
+                5,
+                4
+              ],
+              "heights": [
+                32.73,
+                29.09,
+                25.45,
+                18.18,
+                14.55
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-05",
+              "advisorName": "刘洋",
+              "segmentCount": 5,
+              "total": 39,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                11,
+                9,
+                8,
+                6,
+                5
+              ],
+              "heights": [
+                33.85,
+                27.69,
+                24.62,
+                18.46,
+                15.38
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-06",
+              "advisorName": "赵敏",
+              "segmentCount": 5,
+              "total": 44,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                13,
+                11,
+                8,
+                7,
+                5
+              ],
+              "heights": [
+                35.45,
+                30,
+                21.82,
+                19.09,
+                13.64
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-07",
+              "advisorName": "孙磊",
+              "segmentCount": 5,
+              "total": 25,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                7,
+                6,
+                5,
+                4,
+                3
+              ],
+              "heights": [
+                33.6,
+                28.8,
+                24,
+                19.2,
+                14.4
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-08",
+              "advisorName": "周婷",
+              "segmentCount": 5,
+              "total": 21,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                6,
+                5,
+                4,
+                3,
+                3
+              ],
+              "heights": [
+                34.29,
+                28.57,
+                22.86,
+                17.14,
+                17.14
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            }
+          ]
+        },
+        "overdueRowCount": 7,
+        "conversion": [
+          "78.6%",
+          "62.1%",
+          "44.3%",
+          "27.5%"
+        ]
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "board-full",
+      "file": "docs/screenshots/board-full.png",
+      "route": "/sales/team?role=site_owner",
+      "entry": "?role=site_owner",
+      "state": {
+        "role": "site_owner",
+        "scope": "site",
+        "scopeValue": "site-all",
+        "memberRowCount": 8,
+        "members": [
+          {
+            "id": "A-01",
+            "name": "张伟",
+            "overdueCount": 3,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "12,345",
+            "amountCents": 1234500,
+            "holdingText": "42 / 50"
+          },
+          {
+            "id": "A-02",
+            "name": "李娜",
+            "overdueCount": 5,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "8,600",
+            "amountCents": 860000,
+            "holdingText": "47 / 50"
+          },
+          {
+            "id": "A-03",
+            "name": "王强",
+            "overdueCount": 0,
+            "overdueClass": false,
+            "overdueColor": "rgb(31, 39, 51)",
+            "amountText": "0",
+            "amountCents": 0,
+            "holdingText": "18 / 40"
+          },
+          {
+            "id": "A-04",
+            "name": "陈静",
+            "overdueCount": 1,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "24,100",
+            "amountCents": 2410000,
+            "holdingText": "33 / 45"
+          },
+          {
+            "id": "A-05",
+            "name": "刘洋",
+            "overdueCount": 2,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "17,500",
+            "amountCents": 1750000,
+            "holdingText": "39 / 50"
+          },
+          {
+            "id": "A-06",
+            "name": "赵敏",
+            "overdueCount": 4,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "5,200",
+            "amountCents": 520000,
+            "holdingText": "44 / 50"
+          },
+          {
+            "id": "A-07",
+            "name": "孙磊",
+            "overdueCount": 1,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "9,900",
+            "amountCents": 990000,
+            "holdingText": "25 / 40"
+          },
+          {
+            "id": "A-08",
+            "name": "周婷",
+            "overdueCount": 0,
+            "overdueClass": false,
+            "overdueColor": "rgb(31, 39, 51)",
+            "amountText": "3,800",
+            "amountCents": 380000,
+            "holdingText": "21 / 40"
+          }
+        ],
+        "funnel": {
+          "advisorCount": 8,
+          "stageCount": 5,
+          "rows": [
+            {
+              "advisorId": "A-01",
+              "advisorName": "张伟",
+              "segmentCount": 5,
+              "total": 42,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                12,
+                10,
+                8,
+                7,
+                5
+              ],
+              "heights": [
+                34.29,
+                28.57,
+                22.86,
+                20,
+                14.28
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-02",
+              "advisorName": "李娜",
+              "segmentCount": 5,
+              "total": 47,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                14,
+                12,
+                9,
+                7,
+                5
+              ],
+              "heights": [
+                35.74,
+                30.64,
+                22.98,
+                17.87,
+                12.77
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-03",
+              "advisorName": "王强",
+              "segmentCount": 5,
+              "total": 18,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                6,
+                4,
+                3,
+                3,
+                2
+              ],
+              "heights": [
+                40,
+                26.67,
+                20,
+                20,
+                13.33
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-04",
+              "advisorName": "陈静",
+              "segmentCount": 5,
+              "total": 33,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                9,
+                8,
+                7,
+                5,
+                4
+              ],
+              "heights": [
+                32.73,
+                29.09,
+                25.45,
+                18.18,
+                14.55
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-05",
+              "advisorName": "刘洋",
+              "segmentCount": 5,
+              "total": 39,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                11,
+                9,
+                8,
+                6,
+                5
+              ],
+              "heights": [
+                33.85,
+                27.69,
+                24.62,
+                18.46,
+                15.38
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-06",
+              "advisorName": "赵敏",
+              "segmentCount": 5,
+              "total": 44,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                13,
+                11,
+                8,
+                7,
+                5
+              ],
+              "heights": [
+                35.45,
+                30,
+                21.82,
+                19.09,
+                13.64
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-07",
+              "advisorName": "孙磊",
+              "segmentCount": 5,
+              "total": 25,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                7,
+                6,
+                5,
+                4,
+                3
+              ],
+              "heights": [
+                33.6,
+                28.8,
+                24,
+                19.2,
+                14.4
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-08",
+              "advisorName": "周婷",
+              "segmentCount": 5,
+              "total": 21,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                6,
+                5,
+                4,
+                3,
+                3
+              ],
+              "heights": [
+                34.29,
+                28.57,
+                22.86,
+                17.14,
+                17.14
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            }
+          ]
+        },
+        "overdueRowCount": 7,
+        "conversion": [
+          "78.6%",
+          "62.1%",
+          "44.3%",
+          "27.5%"
+        ]
+      },
+      "consoleErrors": []
+    },
+    {
+      "name": "board-scope-switch",
+      "file": "docs/screenshots/board-scope-switch.png",
+      "route": "/sales/team?role=site_owner",
+      "entry": "?role=site_owner",
+      "state": {
+        "role": "site_owner",
+        "scope": "team",
+        "scopeValue": "team-sup-b",
+        "memberRowCount": 4,
+        "members": [
+          {
+            "id": "A-01",
+            "name": "张伟",
+            "overdueCount": 3,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "12,345",
+            "amountCents": 1234500,
+            "holdingText": "42 / 50"
+          },
+          {
+            "id": "A-02",
+            "name": "李娜",
+            "overdueCount": 5,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "8,600",
+            "amountCents": 860000,
+            "holdingText": "47 / 50"
+          },
+          {
+            "id": "A-03",
+            "name": "王强",
+            "overdueCount": 0,
+            "overdueClass": false,
+            "overdueColor": "rgb(31, 39, 51)",
+            "amountText": "0",
+            "amountCents": 0,
+            "holdingText": "18 / 40"
+          },
+          {
+            "id": "A-04",
+            "name": "陈静",
+            "overdueCount": 1,
+            "overdueClass": true,
+            "overdueColor": "rgb(213, 73, 65)",
+            "amountText": "24,100",
+            "amountCents": 2410000,
+            "holdingText": "33 / 45"
+          }
+        ],
+        "funnel": {
+          "advisorCount": 4,
+          "stageCount": 5,
+          "rows": [
+            {
+              "advisorId": "A-01",
+              "advisorName": "张伟",
+              "segmentCount": 5,
+              "total": 42,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                12,
+                10,
+                8,
+                7,
+                5
+              ],
+              "heights": [
+                34.29,
+                28.57,
+                22.86,
+                20,
+                14.28
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-02",
+              "advisorName": "李娜",
+              "segmentCount": 5,
+              "total": 47,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                14,
+                12,
+                9,
+                7,
+                5
+              ],
+              "heights": [
+                35.74,
+                30.64,
+                22.98,
+                17.87,
+                12.77
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-03",
+              "advisorName": "王强",
+              "segmentCount": 5,
+              "total": 18,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                6,
+                4,
+                3,
+                3,
+                2
+              ],
+              "heights": [
+                40,
+                26.67,
+                20,
+                20,
+                13.33
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            },
+            {
+              "advisorId": "A-04",
+              "advisorName": "陈静",
+              "segmentCount": 5,
+              "total": 33,
+              "heightSum": 120,
+              "stages": [
+                "new",
+                "contacted",
+                "visited",
+                "negotiating",
+                "signed"
+              ],
+              "counts": [
+                9,
+                8,
+                7,
+                5,
+                4
+              ],
+              "heights": [
+                32.73,
+                29.09,
+                25.45,
+                18.18,
+                14.55
+              ],
+              "colors": [
+                "rgb(0, 82, 217)",
+                "rgb(43, 164, 113)",
+                "rgb(227, 115, 24)",
+                "rgb(139, 92, 246)",
+                "rgb(213, 73, 65)"
+              ],
+              "renderedSegments": 5
+            }
+          ]
+        },
+        "overdueRowCount": 4,
+        "conversion": [
+          "78.6%",
+          "62.1%",
+          "44.3%",
+          "27.5%"
+        ]
+      },
+      "consoleErrors": []
+    }
+  ],
+  "forbidden": {
+    "file": "docs/screenshots/ac1-403.png",
+    "route": "/sales/team?role=consultant",
+    "entry": "?role=consultant",
+    "state": {
+      "has403": true,
+      "title": "无权访问",
+      "desc": "该页面仅招商主管与会所负责人可访问",
+      "code": "403",
+      "memberTable": false,
+      "overdueTable": false,
+      "funnelChart": false,
+      "scopeSwitch": false
+    },
+    "consoleErrors": []
+  },
+  "overdue": {
+    "file": "docs/screenshots/ac2-overdue-red.png",
+    "zoomFile": "docs/screenshots/ac2-overdue-red-zoom.png",
+    "route": "/sales/team?role=site_owner",
+    "entry": "?role=site_owner",
+    "members": [
+      {
+        "id": "A-01",
+        "name": "张伟",
+        "overdue": 3,
+        "color": "rgb(213, 73, 65)"
+      },
+      {
+        "id": "A-02",
+        "name": "李娜",
+        "overdue": 5,
+        "color": "rgb(213, 73, 65)"
+      },
+      {
+        "id": "A-03",
+        "name": "王强",
+        "overdue": 0,
+        "color": "rgb(31, 39, 51)"
+      },
+      {
+        "id": "A-04",
+        "name": "陈静",
+        "overdue": 1,
+        "color": "rgb(213, 73, 65)"
+      },
+      {
+        "id": "A-05",
+        "name": "刘洋",
+        "overdue": 2,
+        "color": "rgb(213, 73, 65)"
+      },
+      {
+        "id": "A-06",
+        "name": "赵敏",
+        "overdue": 4,
+        "color": "rgb(213, 73, 65)"
+      },
+      {
+        "id": "A-07",
+        "name": "孙磊",
+        "overdue": 1,
+        "color": "rgb(213, 73, 65)"
+      },
+      {
+        "id": "A-08",
+        "name": "周婷",
+        "overdue": 0,
+        "color": "rgb(31, 39, 51)"
+      }
+    ],
+    "markedCount": 6,
+    "cleanCount": 2,
+    "markedAllRed": true,
+    "cleanNoneRed": true,
+    "consoleErrors": []
+  },
+  "transfer": {
+    "dialogFile": "docs/screenshots/ac3-transfer-dialog.png",
+    "afterFile": "docs/screenshots/ac3-transfer-after.png",
+    "route": "/sales/team?role=site_owner",
+    "entry": "?role=site_owner",
+    "leadId": "L-1042",
+    "beforeOwner": "张伟",
+    "dialog": {
+      "dialog": true,
+      "targetLine": "青桁智能装备 · 当前负责人 张伟",
+      "options": [
+        {
+          "value": "A-02",
+          "label": "李娜（主管 A 团队）"
+        },
+        {
+          "value": "A-03",
+          "label": "王强（主管 A 团队）"
+        },
+        {
+          "value": "A-04",
+          "label": "陈静（主管 A 团队）"
+        }
+      ],
+      "optionCount": 3,
+      "currentAdvisor": "A-01",
+      "leadId": "L-1042"
+    },
+    "after": {
+      "ownerText": "王强",
+      "ownerId": "A-03",
+      "ownerName": "王强",
+      "dialogClosed": true,
+      "rowCount": 7
+    },
+    "requestBody": {
+      "leadId": "L-1042",
+      "toAdvisorId": "A-03"
+    },
+    "consoleErrors": []
+  },
+  "funnel": {
+    "file": "docs/screenshots/ac4-funnel-stack.png",
+    "route": "/sales/team?role=site_owner",
+    "entry": "?role=site_owner",
+    "advisorCount": 8,
+    "stageCount": 5,
+    "rows": [
+      {
+        "advisorId": "A-01",
+        "advisorName": "张伟",
+        "segmentCount": 5,
+        "renderedSegments": 5,
+        "total": 42,
+        "counts": [
+          12,
+          10,
+          8,
+          7,
+          5
+        ],
+        "heightSum": 120,
+        "stages": [
+          "new",
+          "contacted",
+          "visited",
+          "negotiating",
+          "signed"
+        ],
+        "colors": [
+          "rgb(0, 82, 217)",
+          "rgb(43, 164, 113)",
+          "rgb(227, 115, 24)",
+          "rgb(139, 92, 246)",
+          "rgb(213, 73, 65)"
+        ]
+      },
+      {
+        "advisorId": "A-02",
+        "advisorName": "李娜",
+        "segmentCount": 5,
+        "renderedSegments": 5,
+        "total": 47,
+        "counts": [
+          14,
+          12,
+          9,
+          7,
+          5
+        ],
+        "heightSum": 120,
+        "stages": [
+          "new",
+          "contacted",
+          "visited",
+          "negotiating",
+          "signed"
+        ],
+        "colors": [
+          "rgb(0, 82, 217)",
+          "rgb(43, 164, 113)",
+          "rgb(227, 115, 24)",
+          "rgb(139, 92, 246)",
+          "rgb(213, 73, 65)"
+        ]
+      },
+      {
+        "advisorId": "A-03",
+        "advisorName": "王强",
+        "segmentCount": 5,
+        "renderedSegments": 5,
+        "total": 18,
+        "counts": [
+          6,
+          4,
+          3,
+          3,
+          2
+        ],
+        "heightSum": 120,
+        "stages": [
+          "new",
+          "contacted",
+          "visited",
+          "negotiating",
+          "signed"
+        ],
+        "colors": [
+          "rgb(0, 82, 217)",
+          "rgb(43, 164, 113)",
+          "rgb(227, 115, 24)",
+          "rgb(139, 92, 246)",
+          "rgb(213, 73, 65)"
+        ]
+      },
+      {
+        "advisorId": "A-04",
+        "advisorName": "陈静",
+        "segmentCount": 5,
+        "renderedSegments": 5,
+        "total": 33,
+        "counts": [
+          9,
+          8,
+          7,
+          5,
+          4
+        ],
+        "heightSum": 120,
+        "stages": [
+          "new",
+          "contacted",
+          "visited",
+          "negotiating",
+          "signed"
+        ],
+        "colors": [
+          "rgb(0, 82, 217)",
+          "rgb(43, 164, 113)",
+          "rgb(227, 115, 24)",
+          "rgb(139, 92, 246)",
+          "rgb(213, 73, 65)"
+        ]
+      },
+      {
+        "advisorId": "A-05",
+        "advisorName": "刘洋",
+        "segmentCount": 5,
+        "renderedSegments": 5,
+        "total": 39,
+        "counts": [
+          11,
+          9,
+          8,
+          6,
+          5
+        ],
+        "heightSum": 120,
+        "stages": [
+          "new",
+          "contacted",
+          "visited",
+          "negotiating",
+          "signed"
+        ],
+        "colors": [
+          "rgb(0, 82, 217)",
+          "rgb(43, 164, 113)",
+          "rgb(227, 115, 24)",
+          "rgb(139, 92, 246)",
+          "rgb(213, 73, 65)"
+        ]
+      },
+      {
+        "advisorId": "A-06",
+        "advisorName": "赵敏",
+        "segmentCount": 5,
+        "renderedSegments": 5,
+        "total": 44,
+        "counts": [
+          13,
+          11,
+          8,
+          7,
+          5
+        ],
+        "heightSum": 120,
+        "stages": [
+          "new",
+          "contacted",
+          "visited",
+          "negotiating",
+          "signed"
+        ],
+        "colors": [
+          "rgb(0, 82, 217)",
+          "rgb(43, 164, 113)",
+          "rgb(227, 115, 24)",
+          "rgb(139, 92, 246)",
+          "rgb(213, 73, 65)"
+        ]
+      },
+      {
+        "advisorId": "A-07",
+        "advisorName": "孙磊",
+        "segmentCount": 5,
+        "renderedSegments": 5,
+        "total": 25,
+        "counts": [
+          7,
+          6,
+          5,
+          4,
+          3
+        ],
+        "heightSum": 120,
+        "stages": [
+          "new",
+          "contacted",
+          "visited",
+          "negotiating",
+          "signed"
+        ],
+        "colors": [
+          "rgb(0, 82, 217)",
+          "rgb(43, 164, 113)",
+          "rgb(227, 115, 24)",
+          "rgb(139, 92, 246)",
+          "rgb(213, 73, 65)"
+        ]
+      },
+      {
+        "advisorId": "A-08",
+        "advisorName": "周婷",
+        "segmentCount": 5,
+        "renderedSegments": 5,
+        "total": 21,
+        "counts": [
+          6,
+          5,
+          4,
+          3,
+          3
+        ],
+        "heightSum": 120,
+        "stages": [
+          "new",
+          "contacted",
+          "visited",
+          "negotiating",
+          "signed"
+        ],
+        "colors": [
+          "rgb(0, 82, 217)",
+          "rgb(43, 164, 113)",
+          "rgb(227, 115, 24)",
+          "rgb(139, 92, 246)",
+          "rgb(213, 73, 65)"
+        ]
+      }
+    ],
+    "consoleErrors": []
+  },
+  "scope": {
+    "file": "docs/screenshots/board-scope-switch.png",
+    "fullFile": "docs/screenshots/board-full.png",
+    "route": "/sales/team?role=site_owner",
+    "entry": "?role=site_owner",
+    "teamRowCount": 4,
+    "siteRowCount": 8,
+    "switchedRowCount": 4,
+    "teamScope": "team",
+    "siteScope": "site",
+    "scopeValue": "team-sup-b",
+    "consoleErrors": []
+  }
+}
