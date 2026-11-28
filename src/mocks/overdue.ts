@@ -2,7 +2,7 @@ import type { OverdueItem } from "../types/board";
 
 /**
  * 超时与即将回收清单（虚构）。7 行：5 行阶段超时、2 行即将回收（daysToReclaim <= 3）。
- * 企业名全部虚构，刻意避开任何真实企业或客户名称。
+ * 企业名全部虚构，仅用于本单功能演示。
  */
 export const OVERDUE_ITEMS: OverdueItem[] = [
   {

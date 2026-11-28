@@ -1,5 +1,3 @@
-$ node scripts/verify-shots.mjs
-
 OK   ac1-403 是 PNG（魔数 89504e470d0a1a0a），字节数 61396
 OK   ac1-403 字节数 > 15000（实际 61396）
 OK   ac1-403 控制台错误数 = 0（实际 0）
@@ -73,6 +71,3 @@ OK   金额：1234500 分显示为 12,345（实际 12,345）
 OK   持有线索数显示为「42 / 50」（实际 42 / 50）
 SHOTS=8 FAILED=0
 VERIFY_SHOTS=PASS
-
-
-EXIT=0
