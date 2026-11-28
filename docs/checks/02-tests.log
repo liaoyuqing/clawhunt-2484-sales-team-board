@@ -3,79 +3,89 @@ $ npx vitest run --reporter=verbose
 
  RUN  v3.2.7 E:/AI接单/Clawhunt/delivery/work/2484/repo
 
- ✓ tests/index.spec.ts > 截图索引与文件一致性 > 索引点名的每张 PNG 都真的存在于 docs/screenshots/ 5ms
+ ✓ tests/index.spec.ts > 截图索引与文件一致性 > 索引点名的每张 PNG 都真的存在于 docs/screenshots/ 7ms
  ✓ tests/index.spec.ts > 截图索引与文件一致性 > 四条 AC 各自的截图都在索引里被点名 2ms
- ✓ tests/index.spec.ts > 截图索引与文件一致性 > 索引里的入口参数全部取自演示入口常量集合 2ms
+ ✓ tests/index.spec.ts > 截图索引与文件一致性 > 索引里的入口参数全部取自演示入口常量集合 1ms
  ✓ tests/index.spec.ts > 截图索引与文件一致性 > 索引不出现任何本机地址或端口形式的链接 1ms
- ✓ tests/index.spec.ts > 截图索引与文件一致性 > 每条 AC 的机器可读日志都在 docs/checks/ 下且非空 2ms
- ✓ tests/sort.spec.ts > lib/sort.ts 三态排序 > 同一列三次点击走 降序 → 升序 → 无序 5ms
- ✓ tests/sort.spec.ts > lib/sort.ts 三态排序 > 换一列时重置为降序 0ms
+ ✓ tests/index.spec.ts > 截图索引与文件一致性 > 每条 AC 的机器可读日志都在 docs/checks/ 下且非空 3ms
+ ✓ tests/sort.spec.ts > lib/sort.ts 三态排序 > 同一列三次点击走 降序 → 升序 → 无序 4ms
+ ✓ tests/sort.spec.ts > lib/sort.ts 三态排序 > 换一列时重置为降序 1ms
  ✓ tests/sort.spec.ts > lib/sort.ts 三态排序 > 无序时原样返回且不改入参 1ms
  ✓ tests/sort.spec.ts > lib/sort.ts 各列类型排序 > 数值列按数值排序（不是字符串字典序） 1ms
  ✓ tests/sort.spec.ts > lib/sort.ts 各列类型排序 > 金额列按分数值排序 0ms
- ✓ tests/sort.spec.ts > lib/sort.ts 各列类型排序 > 字符串列按中文排序规则 16ms
+ ✓ tests/sort.spec.ts > lib/sort.ts 各列类型排序 > 字符串列按中文排序规则 20ms
  ✓ tests/sort.spec.ts > lib/sort.ts 各列类型排序 > 含 null 的列：null 恒排末尾（升序与降序都一样） 0ms
  ✓ tests/sort.spec.ts > lib/sort.ts 各列类型排序 > 排序不改入参数组顺序 0ms
- ✓ tests/sort.spec.ts > 金额格式化（首年金额口径） > 1234500 分 → 12,345 元 14ms
+ ✓ tests/sort.spec.ts > 金额格式化（首年金额口径） > 1234500 分 → 12,345 元 21ms
  ✓ tests/sort.spec.ts > 金额格式化（首年金额口径） > 0 分 → 0 元 0ms
- ✓ tests/sort.spec.ts > 金额格式化（首年金额口径） > 万为单位保留两位：1234500 分 → 1.23 万 1ms
- ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 阶段数常量是 5，分段数与之相等 2ms
- ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 分段顺序与阶段顺序一致，缺项补 0 1ms
+ ✓ tests/sort.spec.ts > 金额格式化（首年金额口径） > 万为单位保留两位：1234500 分 → 1.23 万 0ms
+ ✓ tests/security.spec.tsx > 渲染安全：数据按纯文本渲染 > 成员表把含脚本标签的顾问名当文本显示，DOM 里不出现 script/img 节点 94ms
+ ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 阶段数常量是 5，分段数与之相等 3ms
+ ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 分段顺序与阶段顺序一致，缺项补 0 2ms
  ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 段高之和严格等于传入的总高度（末段补齐舍入误差） 1ms
  ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 段高与线索数成正比：数量翻倍则高度约翻倍 0ms
  ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 线索总数为 0 时每段高度都是 0，不产生 NaN 0ms
- ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 每段带阶段配色，五段五色互不相同 0ms
- ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 批量构建保持入参行序 0ms
- ✓ tests/member-table.spec.tsx > AC2 阶段超时数 > 0 的单元格标红 > 超时数大于 0 的单元格带 overdue-cell 类且颜色是预定义红 #d54941 97ms
+ ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 每段带阶段配色，五段五色互不相同 1ms
+ ✓ tests/chart.spec.tsx > lib/chart.ts buildStackRow 纯函数 > 批量构建保持入参行序 1ms
+ ✓ tests/chart.spec.tsx > AC4 堆叠条形图每名顾问一行且分段数等于阶段数 > 行数等于顾问数（8），每行 5 段 129ms
+ ✓ tests/chart.spec.tsx > AC4 堆叠条形图每名顾问一行且分段数等于阶段数 > 每行的段元素实际渲染 5 个，且阶段各不相同 46ms
+ ✓ tests/chart.spec.tsx > AC4 堆叠条形图每名顾问一行且分段数等于阶段数 > 每段高度之和等于该顾问线索总数（几何自洽） 30ms
  ✓ tests/perm.spec.tsx > 权限判定 lib/perm.ts > 招商主管与会所负责人可看，顾问不可看 2ms
  ✓ tests/perm.spec.tsx > 权限判定 lib/perm.ts > 只有会所负责人拿到多于一档的范围选项 3ms
- ✓ tests/perm.spec.tsx > AC1 顾问访问显示 403 页 > 以 consultant 渲染时出现 board-403，且没有成员表 42ms
- ✓ tests/perm.spec.tsx > AC1 顾问访问显示 403 页 > 403 页有标题「无权访问」与指定说明文案 5ms
- ✓ tests/perm.spec.tsx > AC1 顾问访问显示 403 页 > 403 页不留任何团队数据入口：清单、漏斗、转化都不渲染 4ms
- ✓ tests/perm.spec.tsx > AC1 顾问访问显示 403 页 > 是渲染 403 页而不是重定向：路由数据属性仍是 /sales/team 4ms
- ✓ tests/member-table.spec.tsx > AC2 阶段超时数 > 0 的单元格标红 > 超时数为 0 的单元格不带 overdue-cell 类（反向对照） 23ms
- ✓ tests/member-table.spec.tsx > AC2 阶段超时数 > 0 的单元格标红 > 八个顾问里恰好 6 个超时、2 个不超时 23ms
+ ✓ tests/perm.spec.tsx > AC1 顾问访问显示 403 页 > 以 consultant 渲染时出现 board-403，且没有成员表 49ms
+ ✓ tests/perm.spec.tsx > AC1 顾问访问显示 403 页 > 403 页有标题「无权访问」与指定说明文案 8ms
+ ✓ tests/perm.spec.tsx > AC1 顾问访问显示 403 页 > 403 页不留任何团队数据入口：清单、漏斗、转化都不渲染 8ms
+ ✓ tests/perm.spec.tsx > AC1 顾问访问显示 403 页 > 是渲染 403 页而不是重定向：路由数据属性仍是 /sales/team 7ms
+ ✓ tests/member-table.spec.tsx > AC2 阶段超时数 > 0 的单元格标红 > 超时数大于 0 的单元格带 overdue-cell 类且颜色是预定义红 #d54941 122ms
+ ✓ tests/member-table.spec.tsx > AC2 阶段超时数 > 0 的单元格标红 > 超时数为 0 的单元格不带 overdue-cell 类（反向对照） 24ms
+ ✓ tests/member-table.spec.tsx > AC2 阶段超时数 > 0 的单元格标红 > 八个顾问里恰好 6 个超时、2 个不超时 24ms
  ✓ tests/member-table.spec.tsx > AC2 阶段超时数 > 0 的单元格标红 > 标红用的是样式表里唯一确定的 --board-danger 红色（#d54941） 18ms
- ✓ tests/member-table.spec.tsx > AC2 阶段超时数 > 0 的单元格标红 > 表格按顾问数渲染 8 行，且带行数数据属性 15ms
- ✓ tests/member-table.spec.tsx > 成员表列与金额口径 > 七个列头齐全，含「首年金额」口径标注 14ms
- ✓ tests/member-table.spec.tsx > 成员表列与金额口径 > 1234500 分显示为 12,345（元，四舍五入加千分位） 9ms
- ✓ tests/member-table.spec.tsx > 成员表列与金额口径 > 持有线索数显示为「已用 / 上限」 12ms
- ✓ tests/chart.spec.tsx > AC4 堆叠条形图每名顾问一行且分段数等于阶段数 > 行数等于顾问数（8），每行 5 段 119ms
- ✓ tests/chart.spec.tsx > AC4 堆叠条形图每名顾问一行且分段数等于阶段数 > 每行的段元素实际渲染 5 个，且阶段各不相同 38ms
- ✓ tests/chart.spec.tsx > AC4 堆叠条形图每名顾问一行且分段数等于阶段数 > 每段高度之和等于该顾问线索总数（几何自洽） 28ms
- ✓ tests/chart.spec.tsx > AC4 堆叠条形图每名顾问一行且分段数等于阶段数 > 图例列出五个阶段名 28ms
- ✓ tests/board.spec.tsx > 范围切换 > 会所负责人看到切换控件，两档以上可选 175ms
- ✓ tests/board.spec.tsx > 范围切换 > 招商主管不显示范围切换控件 41ms
- ✓ tests/transfer.spec.tsx > AC3 清单转派后该行负责人更新 > 点转派 → 选顾问 → 确认后，该行负责人变成新顾问名 357ms
- ✓ tests/member-table.spec.tsx > 成员表排序 > 点超时数列头按数值降序，再点变升序，第三次回到无序 250ms
- ✓ tests/member-table.spec.tsx > 成员表排序 > 金额列按分数值排序（不是按字符串） 61ms
- ✓ tests/transfer.spec.tsx > AC3 清单转派后该行负责人更新 > 更新后旧负责人名字在该行内不再命中 155ms
- ✓ tests/board.spec.tsx > 范围切换 > 切到全会所后 8 名顾问都在，切回团队后只剩 4 名 257ms
- ✓ tests/board.spec.tsx > 转化概览 > 默认时间范围是近 90 天，四段转化各有转化率与平均停留天数 41ms
- ✓ tests/board.spec.tsx > 页面整体编排 > 主管进来能看到四块区域：成员表、漏斗、转化、清单 29ms
+ ✓ tests/member-table.spec.tsx > AC2 阶段超时数 > 0 的单元格标红 > 表格按顾问数渲染 8 行，且带行数数据属性 20ms
+ ✓ tests/security.spec.tsx > 渲染安全：数据按纯文本渲染 > 超时清单把含脚本标签的企业名当文本显示，不产生可执行节点 12ms
+ ✓ tests/security.spec.tsx > 源码里不存在原始 HTML 注入面 > 全部 src 下 ts/tsx 都不含 dangerouslySetInnerHTML 1ms
+ ✓ tests/security.spec.tsx > 源码里不存在原始 HTML 注入面 > 不含 innerHTML / outerHTML 赋值 1ms
+ ✓ tests/security.spec.tsx > 源码里不存在原始 HTML 注入面 > 不含 eval 与 new Function 0ms
+ ✓ tests/security.spec.tsx > 源码里不存在原始 HTML 注入面 > 不含 document.write 0ms
+ ✓ tests/security.spec.tsx > 依赖与出网边界 > 运行时依赖只有 React 生态与 TDesign 2ms
+ ✓ tests/security.spec.tsx > 依赖与出网边界 > 请求地址是同源相对路径，不指向外部主机 1ms
+ ✓ tests/security.spec.tsx > 依赖与出网边界 > src 下不出现硬编码的外部主机地址 1ms
+ ✓ tests/security.spec.tsx > 依赖与出网边界 > 每个源文件都是非空的真实实现，不是空壳 4ms
+ ✓ tests/member-table.spec.tsx > 成员表列与金额口径 > 七个列头齐全，含「首年金额」口径标注 21ms
+ ✓ tests/member-table.spec.tsx > 成员表列与金额口径 > 1234500 分显示为 12,345（元，四舍五入加千分位） 11ms
+ ✓ tests/member-table.spec.tsx > 成员表列与金额口径 > 持有线索数显示为「已用 / 上限」 10ms
+ ✓ tests/chart.spec.tsx > AC4 堆叠条形图每名顾问一行且分段数等于阶段数 > 图例列出五个阶段名 27ms
+ ✓ tests/transfer.spec.tsx > AC3 清单转派后该行负责人更新 > 点转派 → 选顾问 → 确认后，该行负责人变成新顾问名 401ms
+ ✓ tests/member-table.spec.tsx > 成员表排序 > 点超时数列头按数值降序，再点变升序，第三次回到无序 267ms
+ ✓ tests/member-table.spec.tsx > 成员表排序 > 金额列按分数值排序（不是按字符串） 76ms
+ ✓ tests/board.spec.tsx > 范围切换 > 会所负责人看到切换控件，两档以上可选 192ms
+ ✓ tests/transfer.spec.tsx > AC3 清单转派后该行负责人更新 > 更新后旧负责人名字在该行内不再命中 154ms
+ ✓ tests/board.spec.tsx > 范围切换 > 招商主管不显示范围切换控件 45ms
+ ✓ tests/member-table.spec.tsx > 成员表排序 > 顾问名列按中文排序规则升序 107ms
+ ✓ tests/transfer.spec.tsx > AC3 清单转派后该行负责人更新 > 就地更新：只换这一行的负责人，其他行与行数都不变（不重载整张清单） 216ms
+ ✓ tests/transfer.spec.tsx > AC3 清单转派后该行负责人更新 > 转派下拉只列同一团队的顾问，不含其他团队与本人 63ms
+ ✓ tests/board.spec.tsx > 范围切换 > 切到全会所后 8 名顾问都在，切回团队后只剩 4 名 261ms
+ ✓ tests/board.spec.tsx > 转化概览 > 默认时间范围是近 90 天，四段转化各有转化率与平均停留天数 34ms
+ ✓ tests/board.spec.tsx > 页面整体编排 > 主管进来能看到四块区域：成员表、漏斗、转化、清单 34ms
  ✓ tests/board.spec.tsx > 页面整体编排 > 403 页与看板互斥：顾问看不到看板根节点 3ms
- ✓ tests/board.spec.tsx > mock 数据自洽 > 顾问数 8，姓名互不相同，团队分两个 0ms
+ ✓ tests/board.spec.tsx > mock 数据自洽 > 顾问数 8，姓名互不相同，团队分两个 1ms
  ✓ tests/board.spec.tsx > mock 数据自洽 > 至少 3 名顾问超时数大于 0，至少 1 名为 0 0ms
  ✓ tests/board.spec.tsx > mock 数据自洽 > 漏斗每行 5 段，行数等于顾问数 0ms
  ✓ tests/board.spec.tsx > mock 数据自洽 > 超时清单 7 行，其中即将回收 2 行（距回收 <= 3 天） 0ms
  ✓ tests/board.spec.tsx > mock 数据自洽 > 转化概览四段，转化率递减且平均停留递增 0ms
  ✓ tests/board.spec.tsx > mock 数据自洽 > 按团队过滤顾问：A 团队 4 人、B 团队 4 人，无交集 0ms
  ✓ tests/board.spec.tsx > mock 数据自洽 > 演示角色只接受三个合法值，非法值回落默认且不提权 1ms
- ✓ tests/transfer.spec.tsx > AC3 清单转派后该行负责人更新 > 就地更新：只换这一行的负责人，其他行与行数都不变（不重载整张清单） 201ms
- ✓ tests/member-table.spec.tsx > 成员表排序 > 顾问名列按中文排序规则升序 126ms
- ✓ tests/transfer.spec.tsx > AC3 清单转派后该行负责人更新 > 转派下拉只列同一团队的顾问，不含其他团队与本人 49ms
- ✓ tests/transfer.spec.tsx > AC3 转派失败要有回滚 > 请求失败时负责人改回旧值，并给出错误提示 155ms
- ✓ tests/transfer.spec.tsx > AC3 转派失败要有回滚 > 失败后弹窗保持打开，可再次确认成功 153ms
- ✓ tests/transfer.spec.tsx > AC3 转派失败要有回滚 > 点取消关闭弹窗且不改负责人 126ms
- ✓ tests/transfer.spec.tsx > 清单内容 > 七行，含阶段、停留天数或距回收天数 7ms
- ✓ tests/transfer.spec.tsx > 清单内容 > 每行都有转派与查看详情两个操作 11ms
+ ✓ tests/transfer.spec.tsx > AC3 转派失败要有回滚 > 请求失败时负责人改回旧值，并给出错误提示 201ms
+ ✓ tests/transfer.spec.tsx > AC3 转派失败要有回滚 > 失败后弹窗保持打开，可再次确认成功 228ms
+ ✓ tests/transfer.spec.tsx > AC3 转派失败要有回滚 > 点取消关闭弹窗且不改负责人 110ms
+ ✓ tests/transfer.spec.tsx > 清单内容 > 七行，含阶段、停留天数或距回收天数 9ms
+ ✓ tests/transfer.spec.tsx > 清单内容 > 每行都有转派与查看详情两个操作 12ms
 
- Test Files  7 passed (7)
-      Tests  66 passed (66)
-   Start at  20:25:09
-   Duration  6.92s (transform 658ms, setup 2.83s, collect 1.63s, tests 2.76s, environment 8.01s, prepare 1.17s)
+ Test Files  8 passed (8)
+      Tests  76 passed (76)
+   Start at  20:29:35
+   Duration  8.46s (transform 940ms, setup 3.29s, collect 2.56s, tests 3.19s, environment 11.39s, prepare 1.70s)
 
 
 
 
-EXIT=0  DURATION=10.1s
+EXIT=0  DURATION=11.8s

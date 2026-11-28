@@ -46,7 +46,7 @@ npm run preview      # 预览服务器，端口 4196（strictPort）
 
 ```bash
 npm run typecheck    # tsc --noEmit，预期 EXIT=0 且无输出
-npm run test:run     # vitest run，预期 Test Files 7 passed / Tests 66 passed
+npm run test:run     # vitest run，预期 Test Files 8 passed / Tests 76 passed
 npm run verify       # 一条命令跑完 类型检查 → 测试 → 构建，原始输出落 docs/checks/
 ```
 
@@ -54,8 +54,8 @@ npm run verify       # 一条命令跑完 类型检查 → 测试 → 构建，�
 
 ```
 [01-typecheck] EXIT=0
-[02-tests] EXIT=0        Tests  66 passed (66)
-[03-build] EXIT=0        built in 26.99s
+[02-tests] EXIT=0        Tests  76 passed (76)
+[03-build] EXIT=0        built in 29.60s
 VERIFY=PASS
 ```
 
@@ -68,7 +68,13 @@ npm run evidence     # 生成 docs/checks/ac*.log 逐条 AC 日志
 npm run evidence:shots # 上面三步串起来跑
 ```
 
-## 二、目录结构
+## 二、渲染安全与依赖边界
+
+数据一律走 React 的文本子节点渲染，没有一处绕过转义。源码里不存在 `dangerouslySetInnerHTML`、不存在 `innerHTML` / `outerHTML` 赋值、不存在 `eval(` 与 `new Function`、不存在 `document.write`；`tests/security.spec.tsx` 另有两条例证把 `<script>alert(1)</script><img src=x onerror="alert(2)">` 这种形态的数据喂给成员表与超时清单，断言它被当**纯文本**显示、DOM 里不出现任何 `script` 或 `img` 节点。
+
+运行时依赖只有 4 个（React 18.3.1、ReactDOM 18.3.1、react-router-dom 7.18.7、tdesign-react 1.19.0，全部 MIT）。`src/services/api.ts` 里唯一的网络常量是同源相对路径 `API_BASE = "/api"`，mock 模式下连 `fetch` 都不调用；全部 `src` 源码经正则扫描不含任何外部主机地址与裸 IP。逐条清单、许可证与出网边界见 [`docs/dependencies.md`](docs/dependencies.md)。
+
+## 三、目录结构
 
 ```
 src/
@@ -95,7 +101,8 @@ src/
     chart.ts                      堆叠条几何 buildStackRow
   types/board.ts                  角色、阶段、顾问、清单条目、转化步骤等类型
   styles/board.css                样式（含 --board-danger: #d54941）
-tests/                            7 个 spec，66 条用例
+tests/                            8 个 spec，76 条用例
+  security.spec.tsx               渲染安全与依赖边界（转义、无注入面、依赖白名单、同源请求）
 scripts/
   verify.mjs                      类型检查 + 测试 + 构建，产物落 docs/checks/
   screenshot.mjs                  Playwright 截图 + DOM 取证 JSON
@@ -108,7 +115,7 @@ docs/
 shots/dom-evidence.json           截图同源的 DOM 取证（不入库，脚本生成）
 ```
 
-## 三、口径（与需求逐条对齐）
+## 四、口径（与需求逐条对齐）
 
 ### 角色与准入（验收标准 1）
 
@@ -150,7 +157,7 @@ shots/dom-evidence.json           截图同源的 DOM 取证（不入库，脚�
 
 `site_owner` 看到三档（主管 A 团队 / 主管 B 团队 / 全会所），切换后重新请求 `GET /api/sales/dashboard?scope=team|site&supervisorId=...`；`supervisor` 只有自身团队一档，控件不渲染。
 
-## 四、接口对接点
+## 五、接口对接点
 
 | 调用 | 本单实现 | 接真实接口时改哪里 |
 | --- | --- | --- |
@@ -160,7 +167,7 @@ shots/dom-evidence.json           截图同源的 DOM 取证（不入库，脚�
 
 组件层只依赖 `DashboardPayload` 结构，接真接口不需要改组件。
 
-## 五、验收标准对照
+## 六、验收标准对照
 
 | # | 验收条文 | 落点 | 证据 |
 | --- | --- | --- | --- |
@@ -169,21 +176,22 @@ shots/dom-evidence.json           截图同源的 DOM 取证（不入库，脚�
 | 3 | 在清单中转派成功后该行负责人更新（组件测试） | `OverdueList.tsx` + `TransferDialog.tsx` | `tests/transfer.spec.tsx` 9 条；`ac3-transfer-dialog.png`、`ac3-transfer-after.png`；`docs/checks/ac3-transfer.log` |
 | 4 | 堆叠条形图每名顾问一行且分段数等于阶段数（截图） | `lib/chart.ts` + `FunnelChart.tsx` | `tests/chart.spec.tsx` 11 条；`ac4-funnel-stack.png`；`docs/checks/ac4-chart.log` |
 
-## 六、实测数字
+## 七、实测数字
 
 | 项 | 值 | 来源 |
 | --- | --- | --- |
-| 测试文件数 | 7 | `docs/checks/02-tests.log` |
-| 测试用例数 | 66 passed | 同上 |
+| 测试文件数 | 8 | `docs/checks/02-tests.log` |
+| 测试用例数 | 76 passed | 同上 |
 | `tsc --noEmit` | EXIT=0 | `docs/checks/01-typecheck.log` |
-| `vite build` | EXIT=0，26.99 s | `docs/checks/03-build.log` |
+| `vite build` | EXIT=0，29.60 s | `docs/checks/03-build.log` |
 | 构建产物 | index 21.50 kB / react 179.84 kB / CSS 23.34 kB（gzip 7.28 / 59.28 / 4.40 kB） | 同上 |
+| 安全与边界用例 | `tests/security.spec.tsx` 10 条全过（转义、无注入面、依赖白名单、同源请求） | `docs/checks/02-tests.log` |
 | 截图 | 8 张 PNG，1440×1080 @2x | `docs/screenshots/INDEX.md` |
 | `verify-shots` | VERIFY_SHOTS=PASS，断言 0 失败 | `docs/checks/05-verify-shots.log` |
 | 控制台错误 | 全部截图 0 | 同上 |
 | 录屏 | 无（未录制，页面交互已由组件测试与真浏览器 DOM 取证覆盖） | — |
 
-## 七、已知边界
+## 八、已知边界
 
 - 后端接口未就绪，全部数据取自 `src/mocks/`；转派在 mock 里同步生效，不落库。
 - 「查看详情」按钮只做出入口（不跳转），线索详情页属另一工单，本单不实现。
